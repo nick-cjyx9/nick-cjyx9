@@ -128,6 +128,13 @@
   </tr>
   <tr>
     <td align="center">
+      <a href="https://github.com/RealHurrison">
+        <img src="https://avatars2.githubusercontent.com/u/43513000" width="100px;" alt="RealHurrison"/>
+      </a>
+      <br />
+      <a href="https://github.com/RealHurrison">Zhang Yuheng</a>
+    </td>
+    <td align="center">
       <a href="https://github.com/KuLiPai">
         <img src="https://avatars2.githubusercontent.com/u/94775075" width="100px;" alt="KuLiPai"/>
       </a>
@@ -168,13 +175,6 @@
       </a>
       <br />
       <a href="https://github.com/Sanjeever">Sanjeev</a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/WenqiOfficial">
-        <img src="https://avatars2.githubusercontent.com/u/67701681" width="100px;" alt="WenqiOfficial"/>
-      </a>
-      <br />
-      <a href="https://github.com/WenqiOfficial">Chang Lee</a>
     </td>
   </tr>
 </table>
