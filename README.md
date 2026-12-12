@@ -77,18 +77,18 @@
   </tr>
   <tr>
     <td align="center">
-      <a href="https://github.com/yixinBC">
-        <img src="https://avatars2.githubusercontent.com/u/61578883" width="100px;" alt="yixinBC"/>
-      </a>
-      <br />
-      <a href="https://github.com/yixinBC">yixinBC</a>
-    </td>
-    <td align="center">
       <a href="https://github.com/alikia2x">
         <img src="https://avatars2.githubusercontent.com/u/87868889" width="100px;" alt="alikia2x"/>
       </a>
       <br />
       <a href="https://github.com/alikia2x">alikia2x</a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/yixinBC">
+        <img src="https://avatars2.githubusercontent.com/u/61578883" width="100px;" alt="yixinBC"/>
+      </a>
+      <br />
+      <a href="https://github.com/yixinBC">yixinBC</a>
     </td>
     <td align="center">
       <a href="https://github.com/Lil-Ran">
@@ -170,11 +170,11 @@
       <a href="https://github.com/at-wr">Alan Ye</a>
     </td>
     <td align="center">
-      <a href="https://github.com/Sanjeever">
-        <img src="https://avatars2.githubusercontent.com/u/78210374" width="100px;" alt="Sanjeever"/>
+      <a href="https://github.com/WenqiOfficial">
+        <img src="https://avatars2.githubusercontent.com/u/67701681" width="100px;" alt="WenqiOfficial"/>
       </a>
       <br />
-      <a href="https://github.com/Sanjeever">Sanjeev</a>
+      <a href="https://github.com/WenqiOfficial">Chang Lee</a>
     </td>
   </tr>
 </table>
