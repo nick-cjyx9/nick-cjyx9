@@ -1,3 +1,5 @@
+![isekaijoucho](./public/cover.jpeg)
+
 ## Hi, there
 
 <picture>
@@ -5,7 +7,7 @@
 </picture>
 
 - Sophomore[@JNU](https://www.jiangnan.edu.cn)
-- Currently interested in web client security and pyjails
+- Currently interested in low-level computer programming and Number Girl!
 - Hacking for fun with [@r3kapig](https://github.com/r3kapig)
 - Ask me anything at: <https://github.com/nick-cjyx9/nick-cjyx9/discussions>
 
