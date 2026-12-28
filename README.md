@@ -70,20 +70,20 @@
       <a href="https://github.com/NeKoOuO">ɴᴇᴋᴏ</a>
     </td>
     <td align="center">
-      <a href="https://github.com/yixinBC">
-        <img src="https://avatars2.githubusercontent.com/u/61578883" width="100px;" alt="yixinBC"/>
-      </a>
-      <br />
-      <a href="https://github.com/yixinBC">yixinBC</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
       <a href="https://github.com/alikia2x">
         <img src="https://avatars2.githubusercontent.com/u/87868889" width="100px;" alt="alikia2x"/>
       </a>
       <br />
       <a href="https://github.com/alikia2x">alikia2x</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/yixinBC">
+        <img src="https://avatars2.githubusercontent.com/u/61578883" width="100px;" alt="yixinBC"/>
+      </a>
+      <br />
+      <a href="https://github.com/yixinBC">yixinBC</a>
     </td>
     <td align="center">
       <a href="https://github.com/Lil-Ran">
@@ -158,6 +158,13 @@
       <a href="https://github.com/cuijianzhuang">崔健壮</a>
     </td>
     <td align="center">
+      <a href="https://github.com/Sanjeever">
+        <img src="https://avatars2.githubusercontent.com/u/78210374" width="100px;" alt="Sanjeever"/>
+      </a>
+      <br />
+      <a href="https://github.com/Sanjeever">Sanjeev</a>
+    </td>
+    <td align="center">
       <a href="https://github.com/at-wr">
         <img src="https://avatars2.githubusercontent.com/u/45558679" width="100px;" alt="at-wr"/>
       </a>
@@ -170,13 +177,6 @@
       </a>
       <br />
       <a href="https://github.com/WenqiOfficial">Chang Li</a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/Sanjeever">
-        <img src="https://avatars2.githubusercontent.com/u/78210374" width="100px;" alt="Sanjeever"/>
-      </a>
-      <br />
-      <a href="https://github.com/Sanjeever">Sanjeev</a>
     </td>
   </tr>
 </table>
