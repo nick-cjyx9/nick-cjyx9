@@ -70,20 +70,20 @@
       <a href="https://github.com/NeKoOuO">ɴᴇᴋᴏ</a>
     </td>
     <td align="center">
-      <a href="https://github.com/alikia2x">
-        <img src="https://avatars2.githubusercontent.com/u/87868889" width="100px;" alt="alikia2x"/>
-      </a>
-      <br />
-      <a href="https://github.com/alikia2x">alikia2x</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
       <a href="https://github.com/yixinBC">
         <img src="https://avatars2.githubusercontent.com/u/61578883" width="100px;" alt="yixinBC"/>
       </a>
       <br />
       <a href="https://github.com/yixinBC">yixinBC</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/alikia2x">
+        <img src="https://avatars2.githubusercontent.com/u/87868889" width="100px;" alt="alikia2x"/>
+      </a>
+      <br />
+      <a href="https://github.com/alikia2x">alikia2x</a>
     </td>
     <td align="center">
       <a href="https://github.com/Lil-Ran">
@@ -114,18 +114,18 @@
       <a href="https://github.com/aquamarine5">海蓝色的咕咕鸽</a>
     </td>
     <td align="center">
-      <a href="https://github.com/Cnily03">
-        <img src="https://avatars2.githubusercontent.com/u/56472849" width="100px;" alt="Cnily03"/>
-      </a>
-      <br />
-      <a href="https://github.com/Cnily03">Wakaba Muki</a>
-    </td>
-    <td align="center">
       <a href="https://github.com/RealHurrison">
         <img src="https://avatars2.githubusercontent.com/u/43513000" width="100px;" alt="RealHurrison"/>
       </a>
       <br />
       <a href="https://github.com/RealHurrison">Zhang Yuheng</a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Cnily03">
+        <img src="https://avatars2.githubusercontent.com/u/56472849" width="100px;" alt="Cnily03"/>
+      </a>
+      <br />
+      <a href="https://github.com/Cnily03">Wakaba Muki</a>
     </td>
   </tr>
   <tr>
