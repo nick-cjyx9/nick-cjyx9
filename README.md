@@ -158,13 +158,6 @@
       <a href="https://github.com/cuijianzhuang">崔健壮</a>
     </td>
     <td align="center">
-      <a href="https://github.com/Sanjeever">
-        <img src="https://avatars2.githubusercontent.com/u/78210374" width="100px;" alt="Sanjeever"/>
-      </a>
-      <br />
-      <a href="https://github.com/Sanjeever">Sanjeev</a>
-    </td>
-    <td align="center">
       <a href="https://github.com/at-wr">
         <img src="https://avatars2.githubusercontent.com/u/45558679" width="100px;" alt="at-wr"/>
       </a>
@@ -177,6 +170,13 @@
       </a>
       <br />
       <a href="https://github.com/WenqiOfficial">Chang Li</a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Sanjeever">
+        <img src="https://avatars2.githubusercontent.com/u/78210374" width="100px;" alt="Sanjeever"/>
+      </a>
+      <br />
+      <a href="https://github.com/Sanjeever">Sanjeev</a>
     </td>
   </tr>
 </table>
