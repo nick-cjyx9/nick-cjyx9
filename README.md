@@ -49,6 +49,13 @@
       <a href="https://github.com/sb-child">想出网名啦</a>
     </td>
     <td align="center">
+      <a href="https://github.com/anqur">
+        <img src="https://avatars2.githubusercontent.com/u/9910794" width="100px;" alt="anqur"/>
+      </a>
+      <br />
+      <a href="https://github.com/anqur">Anqur</a>
+    </td>
+    <td align="center">
       <a href="https://github.com/yjl9903">
         <img src="https://avatars2.githubusercontent.com/u/30072175" width="100px;" alt="yjl9903"/>
       </a>
@@ -69,6 +76,8 @@
       <br />
       <a href="https://github.com/NeKoOuO">ɴᴇᴋᴏ</a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/yixinBC">
         <img src="https://avatars2.githubusercontent.com/u/61578883" width="100px;" alt="yixinBC"/>
@@ -76,8 +85,6 @@
       <br />
       <a href="https://github.com/yixinBC">yixinBC</a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <a href="https://github.com/alikia2x">
         <img src="https://avatars2.githubusercontent.com/u/87868889" width="100px;" alt="alikia2x"/>
@@ -120,6 +127,8 @@
       <br />
       <a href="https://github.com/RealHurrison">Zhang Yuheng</a>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/Cnily03">
         <img src="https://avatars2.githubusercontent.com/u/56472849" width="100px;" alt="Cnily03"/>
@@ -127,8 +136,6 @@
       <br />
       <a href="https://github.com/Cnily03">Wakaba Muki</a>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <a href="https://github.com/KuLiPai">
         <img src="https://avatars2.githubusercontent.com/u/94775075" width="100px;" alt="KuLiPai"/>
@@ -170,13 +177,6 @@
       </a>
       <br />
       <a href="https://github.com/WenqiOfficial">Chang Li</a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/Sanjeever">
-        <img src="https://avatars2.githubusercontent.com/u/78210374" width="100px;" alt="Sanjeever"/>
-      </a>
-      <br />
-      <a href="https://github.com/Sanjeever">Sanjeev</a>
     </td>
   </tr>
 </table>
